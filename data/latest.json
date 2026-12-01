@@ -540,6 +540,19 @@
     "source": "trudvsem"
   },
   {
+    "id": "52da6608-ed4f-11f1-8321-03f426ee179e",
+    "name": "SRE-инженер",
+    "role_name": "DevOps",
+    "employer": "АО \"СЕВЕРСТАЛЬ-ИНФОКОМ\"",
+    "area": "Город Москва",
+    "sal_rub": 40000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1023501237330/52da6608-ed4f-11f1-8321-03f426ee179e",
+    "source": "trudvsem"
+  },
+  {
     "id": "04cfde68-e960-11f1-a003-75efbbe2ddb4",
     "name": "SRE-инженер",
     "role_name": "DevOps",
@@ -811,6 +824,21 @@
       "Vue"
     ],
     "url": "https://trudvsem.ru/vacancy/card/5147746474134/190649e4-dc46-11f1-9f31-fded8741cd53",
+    "source": "trudvsem"
+  },
+  {
+    "id": "3c71e408-b0ed-11f0-a9be-8feb9d0fc4e0",
+    "name": "Инженер по технической поддержке (сервисный инженер)",
+    "role_name": "DevOps",
+    "employer": "ООО \"МОНЕТА ЛАБС\"",
+    "area": "Республика Татарстан (Татарстан)",
+    "sal_rub": 91000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "Linux"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1211600076225/3c71e408-b0ed-11f0-a9be-8feb9d0fc4e0",
     "source": "trudvsem"
   },
   {
@@ -1193,6 +1221,19 @@
     "experience": "Не указано",
     "skills": [],
     "url": "https://trudvsem.ru/vacancy/card/1247700194290/0134078b-e411-11f1-9be5-7f6c8c1e5938",
+    "source": "trudvsem"
+  },
+  {
+    "id": "d95feb18-ed4e-11f1-945e-6d658c44abd2",
+    "name": "Разработчик ELMA",
+    "role_name": "DevOps",
+    "employer": "АО \"СЕВЕРСТАЛЬ-ИНФОКОМ\"",
+    "area": "Город Санкт-Петербург",
+    "sal_rub": 31500,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1023501237330/d95feb18-ed4e-11f1-945e-6d658c44abd2",
     "source": "trudvsem"
   },
   {
