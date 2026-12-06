@@ -276,22 +276,6 @@
     "source": "trudvsem"
   },
   {
-    "id": "d39f6c18-6086-11f0-bc81-cb26dff57dd7",
-    "name": "Программист",
-    "role_name": "DevOps",
-    "employer": "ООО \"ИНВОЛЬТА\"",
-    "area": "Ивановская область",
-    "sal_rub": 62500,
-    "schedule": "fullDay",
-    "experience": "Не указано",
-    "skills": [
-      "CI/CD",
-      "Vue"
-    ],
-    "url": "https://trudvsem.ru/vacancy/card/1103702023402/d39f6c18-6086-11f0-bc81-cb26dff57dd7",
-    "source": "trudvsem"
-  },
-  {
     "id": "208f6545-79c6-11f1-bfbc-a1d6d860641d",
     "name": "Ведущий DevOps-инженер сопровождения ИС (БД, CI/CD, интеграции)",
     "role_name": "DevOps",
@@ -332,7 +316,7 @@
     "name": "Начальник отдела развертывания программных средств (DevOps)",
     "role_name": "DevOps",
     "employer": "\"НИИАА\" им. В. С. Семенихина",
-    "area": "Не указан",
+    "area": "Город Москва",
     "sal_rub": null,
     "schedule": "fullDay",
     "experience": "Не указано",
@@ -785,30 +769,6 @@
       "CI/CD"
     ],
     "url": "https://trudvsem.ru/vacancy/card/1212300060554/f1b885d0-e783-11f1-8931-dd33cc8cc9df",
-    "source": "trudvsem"
-  },
-  {
-    "id": "3e010b44-d921-11f1-90ce-c3fbd5a0a293",
-    "name": "Руководитель группы разработки (Java Team Lead)",
-    "role_name": "DevOps",
-    "employer": "АО \"НПФ Сбербанка\"",
-    "area": "Город Москва",
-    "sal_rub": 343300,
-    "schedule": "fullDay",
-    "experience": "Не указано",
-    "skills": [
-      "CI/CD",
-      "Docker",
-      "Java",
-      "K8s",
-      "Kafka",
-      "Kubernetes",
-      "MongoDB",
-      "PostgreSQL",
-      "SQL",
-      "Spring"
-    ],
-    "url": "https://trudvsem.ru/vacancy/card/5147746474134/3e010b44-d921-11f1-90ce-c3fbd5a0a293",
     "source": "trudvsem"
   },
   {
