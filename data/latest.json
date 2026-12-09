@@ -340,6 +340,22 @@
     "source": "trudvsem"
   },
   {
+    "id": "98b280b9-7f5c-11f1-8ec3-4d99c9c3a123",
+    "name": "DevOps-инженер (middle) MS",
+    "role_name": "DevOps",
+    "employer": "ООО \"ИН-СОФТ\"",
+    "area": "Новосибирская область",
+    "sal_rub": 200000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "PostgreSQL",
+      "SQL"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1125476171226/98b280b9-7f5c-11f1-8ec3-4d99c9c3a123",
+    "source": "trudvsem"
+  },
+  {
     "id": "208f6545-79c6-11f1-bfbc-a1d6d860641d",
     "name": "Ведущий DevOps-инженер сопровождения ИС (БД, CI/CD, интеграции)",
     "role_name": "DevOps",
@@ -825,33 +841,6 @@
     "source": "trudvsem"
   },
   {
-    "id": "190649e4-dc46-11f1-9f31-fded8741cd53",
-    "name": "Fullstack-разработчик",
-    "role_name": "DevOps",
-    "employer": "ООО \"Джейкет.ру\"",
-    "area": "Город Москва",
-    "sal_rub": 200000,
-    "schedule": "remote",
-    "experience": "Не указано",
-    "skills": [
-      "CSS",
-      "Docker",
-      "Git",
-      "GraphQL",
-      "HTML",
-      "Laravel",
-      "Linux",
-      "MySQL",
-      "PHP",
-      "REST",
-      "REST API",
-      "SQL",
-      "Vue"
-    ],
-    "url": "https://trudvsem.ru/vacancy/card/5147746474134/190649e4-dc46-11f1-9f31-fded8741cd53",
-    "source": "trudvsem"
-  },
-  {
     "id": "3c71e408-b0ed-11f0-a9be-8feb9d0fc4e0",
     "name": "Инженер по технической поддержке (сервисный инженер)",
     "role_name": "DevOps",
@@ -881,45 +870,6 @@
       "Python"
     ],
     "url": "https://trudvsem.ru/vacancy/card/7226c750-02f1-11eb-8600-bfd13399602c/a7a6be80-e959-11f1-b708-c9f19f1be9c2",
-    "source": "trudvsem"
-  },
-  {
-    "id": "a2cee898-e1c2-11f1-bb1f-d3697881a03c",
-    "name": "Младший методолог данных",
-    "role_name": "DevOps",
-    "employer": "ООО \"БКС ФИНТЕХ\"",
-    "area": "Новосибирская область",
-    "sal_rub": 34000,
-    "schedule": "fullDay",
-    "experience": "Не указано",
-    "skills": [],
-    "url": "https://trudvsem.ru/vacancy/card/1197746523259/a2cee898-e1c2-11f1-bb1f-d3697881a03c",
-    "source": "trudvsem"
-  },
-  {
-    "id": "1e9ff739-4492-11f1-8fcb-23fe0b827b56",
-    "name": "разработчик",
-    "role_name": "DevOps",
-    "employer": "ООО \"ЭР-ИКС\"",
-    "area": "Пермский край",
-    "sal_rub": 136200,
-    "schedule": "fullDay",
-    "experience": "Не указано",
-    "skills": [],
-    "url": "https://trudvsem.ru/vacancy/card/1225900013250/1e9ff739-4492-11f1-8fcb-23fe0b827b56",
-    "source": "trudvsem"
-  },
-  {
-    "id": "afd268c0-32e0-11ef-8f49-d549be31d974",
-    "name": "Разработчик",
-    "role_name": "DevOps",
-    "employer": "ООО \"ЭР-ИКС\"",
-    "area": "Пермский край",
-    "sal_rub": 100000,
-    "schedule": "remote",
-    "experience": "Не указано",
-    "skills": [],
-    "url": "https://trudvsem.ru/vacancy/card/1225900013250/afd268c0-32e0-11ef-8f49-d549be31d974",
     "source": "trudvsem"
   },
   {
@@ -989,6 +939,45 @@
       "Spring"
     ],
     "url": "https://trudvsem.ru/vacancy/card/5147746474134/ddd97070-e336-11f1-ab45-3d4e40428e31",
+    "source": "trudvsem"
+  },
+  {
+    "id": "a2cee898-e1c2-11f1-bb1f-d3697881a03c",
+    "name": "Младший методолог данных",
+    "role_name": "DevOps",
+    "employer": "ООО \"БКС ФИНТЕХ\"",
+    "area": "Новосибирская область",
+    "sal_rub": 34000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1197746523259/a2cee898-e1c2-11f1-bb1f-d3697881a03c",
+    "source": "trudvsem"
+  },
+  {
+    "id": "1e9ff739-4492-11f1-8fcb-23fe0b827b56",
+    "name": "разработчик",
+    "role_name": "DevOps",
+    "employer": "ООО \"ЭР-ИКС\"",
+    "area": "Пермский край",
+    "sal_rub": 136200,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1225900013250/1e9ff739-4492-11f1-8fcb-23fe0b827b56",
+    "source": "trudvsem"
+  },
+  {
+    "id": "afd268c0-32e0-11ef-8f49-d549be31d974",
+    "name": "Разработчик",
+    "role_name": "DevOps",
+    "employer": "ООО \"ЭР-ИКС\"",
+    "area": "Пермский край",
+    "sal_rub": 100000,
+    "schedule": "remote",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1225900013250/afd268c0-32e0-11ef-8f49-d549be31d974",
     "source": "trudvsem"
   },
   {
@@ -1127,6 +1116,26 @@
     "source": "trudvsem"
   },
   {
+    "id": "6dc723b4-f3ba-11f1-a30f-bb909998b005",
+    "name": "Ведущий Инженер технической поддержки [pLTE/p5G Box, МТС Веб Сервисы]",
+    "role_name": "DevOps",
+    "employer": "МТС",
+    "area": "Новосибирская область",
+    "sal_rub": 30000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Python"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/7226c750-02f1-11eb-8600-bfd13399602c/6dc723b4-f3ba-11f1-a30f-bb909998b005",
+    "source": "trudvsem"
+  },
+  {
     "id": "05092614-cd41-11f1-acc4-3f3a02315f4e",
     "name": "Ведущий инженер по машинному обучению [Секретарь, МТС Веб Сервисы]",
     "role_name": "DevOps",
@@ -1184,6 +1193,22 @@
     "source": "trudvsem"
   },
   {
+    "id": "cdcc6140-dda2-11f1-8ffc-835e11952b7c",
+    "name": "Старший Владелец продукта [MWS Tables & АФК «Система», МТС Веб Сервисы]",
+    "role_name": "DevOps",
+    "employer": "МТС",
+    "area": "Город Москва",
+    "sal_rub": 225000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "REST",
+      "REST API"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/7226c750-02f1-11eb-8600-bfd13399602c/cdcc6140-dda2-11f1-8ffc-835e11952b7c",
+    "source": "trudvsem"
+  },
+  {
     "id": "7b261442-c327-11f1-9a33-81fa0fc133be",
     "name": "Системный администратор",
     "role_name": "DevOps",
@@ -1202,22 +1227,6 @@
       "Terraform"
     ],
     "url": "https://trudvsem.ru/vacancy/card/1093460002371/7b261442-c327-11f1-9a33-81fa0fc133be",
-    "source": "trudvsem"
-  },
-  {
-    "id": "cdcc6140-dda2-11f1-8ffc-835e11952b7c",
-    "name": "Старший Владелец продукта [MWS Tables & АФК «Система», МТС Веб Сервисы]",
-    "role_name": "DevOps",
-    "employer": "МТС",
-    "area": "Город Москва",
-    "sal_rub": 225000,
-    "schedule": "fullDay",
-    "experience": "Не указано",
-    "skills": [
-      "REST",
-      "REST API"
-    ],
-    "url": "https://trudvsem.ru/vacancy/card/7226c750-02f1-11eb-8600-bfd13399602c/cdcc6140-dda2-11f1-8ffc-835e11952b7c",
     "source": "trudvsem"
   },
   {
