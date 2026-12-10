@@ -119,19 +119,6 @@
     "source": "trudvsem"
   },
   {
-    "id": "0dffae54-ee3a-11f1-8420-27fff18e700c",
-    "name": "Ведущий специалист по машинному обучению и методам обработки информации с применением искусственного интеллекта",
-    "role_name": "Data Engineer",
-    "employer": "ООО  \"НТЦ СЕВЕНТЕСТ\"",
-    "area": "Город Санкт-Петербург",
-    "sal_rub": 135000,
-    "schedule": "fullDay",
-    "experience": "Не указано",
-    "skills": [],
-    "url": "https://trudvsem.ru/vacancy/card/1077847466003/0dffae54-ee3a-11f1-8420-27fff18e700c",
-    "source": "trudvsem"
-  },
-  {
     "id": "3c69f1b8-e7e1-11f1-ba9d-976d66553d64",
     "name": "DevOps-инженер",
     "role_name": "DevOps",
@@ -732,6 +719,27 @@
     "source": "trudvsem"
   },
   {
+    "id": "27e802e0-f47a-11f1-b680-3bbaf03d2541",
+    "name": "Системный инженер",
+    "role_name": "DevOps",
+    "employer": "АО \"ГРИНАТОМ\"",
+    "area": "Город Москва",
+    "sal_rub": 162500,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "CI/CD",
+      "Docker",
+      "Hadoop",
+      "Kafka",
+      "Linux",
+      "MongoDB",
+      "PostgreSQL"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1097746819720/27e802e0-f47a-11f1-b680-3bbaf03d2541",
+    "source": "trudvsem"
+  },
+  {
     "id": "d0406af8-d390-11f1-86ae-9fe7202db8d6",
     "name": "Ведущий разработчик программного обеспечения",
     "role_name": "DevOps",
@@ -955,32 +963,6 @@
     "source": "trudvsem"
   },
   {
-    "id": "1e9ff739-4492-11f1-8fcb-23fe0b827b56",
-    "name": "разработчик",
-    "role_name": "DevOps",
-    "employer": "ООО \"ЭР-ИКС\"",
-    "area": "Пермский край",
-    "sal_rub": 136200,
-    "schedule": "fullDay",
-    "experience": "Не указано",
-    "skills": [],
-    "url": "https://trudvsem.ru/vacancy/card/1225900013250/1e9ff739-4492-11f1-8fcb-23fe0b827b56",
-    "source": "trudvsem"
-  },
-  {
-    "id": "afd268c0-32e0-11ef-8f49-d549be31d974",
-    "name": "Разработчик",
-    "role_name": "DevOps",
-    "employer": "ООО \"ЭР-ИКС\"",
-    "area": "Пермский край",
-    "sal_rub": 100000,
-    "schedule": "remote",
-    "experience": "Не указано",
-    "skills": [],
-    "url": "https://trudvsem.ru/vacancy/card/1225900013250/afd268c0-32e0-11ef-8f49-d549be31d974",
-    "source": "trudvsem"
-  },
-  {
     "id": "ef4b6888-c096-11f1-9dff-97d306130813",
     "name": "Инженер по автоматизации",
     "role_name": "DevOps",
@@ -1190,22 +1172,6 @@
     "experience": "Не указано",
     "skills": [],
     "url": "https://trudvsem.ru/vacancy/card/1117746950155/58f02308-019a-11f1-8523-db81a59d8cd5",
-    "source": "trudvsem"
-  },
-  {
-    "id": "cdcc6140-dda2-11f1-8ffc-835e11952b7c",
-    "name": "Старший Владелец продукта [MWS Tables & АФК «Система», МТС Веб Сервисы]",
-    "role_name": "DevOps",
-    "employer": "МТС",
-    "area": "Город Москва",
-    "sal_rub": 225000,
-    "schedule": "fullDay",
-    "experience": "Не указано",
-    "skills": [
-      "REST",
-      "REST API"
-    ],
-    "url": "https://trudvsem.ru/vacancy/card/7226c750-02f1-11eb-8600-bfd13399602c/cdcc6140-dda2-11f1-8ffc-835e11952b7c",
     "source": "trudvsem"
   },
   {
