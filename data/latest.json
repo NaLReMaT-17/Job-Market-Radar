@@ -182,6 +182,19 @@
     "source": "trudvsem"
   },
   {
+    "id": "c200c4d3-e35d-11f1-9c60-dda0e0f24b9e",
+    "name": "DevOps-инженер",
+    "role_name": "DevOps",
+    "employer": "АО \"НИИ \"ВЕКТОР\"",
+    "area": "Город Санкт-Петербург",
+    "sal_rub": 140000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1117847020400/c200c4d3-e35d-11f1-9c60-dda0e0f24b9e",
+    "source": "trudvsem"
+  },
+  {
     "id": "0b907d58-8753-11f1-9699-4f4591bc4f3e",
     "name": "DevOps-инженер",
     "role_name": "DevOps",
@@ -243,19 +256,6 @@
       "CI/CD"
     ],
     "url": "https://trudvsem.ru/vacancy/card/1106193003003/a55b92c1-c15c-11f1-aa68-7523fb122f6d",
-    "source": "trudvsem"
-  },
-  {
-    "id": "c200c4d3-e35d-11f1-9c60-dda0e0f24b9e",
-    "name": "DevOps-инженер",
-    "role_name": "DevOps",
-    "employer": "АО \"НИИ \"ВЕКТОР\"",
-    "area": "Город Санкт-Петербург",
-    "sal_rub": 140000,
-    "schedule": "fullDay",
-    "experience": "Не указано",
-    "skills": [],
-    "url": "https://trudvsem.ru/vacancy/card/1117847020400/c200c4d3-e35d-11f1-9c60-dda0e0f24b9e",
     "source": "trudvsem"
   },
   {
@@ -551,46 +551,33 @@
     "source": "trudvsem"
   },
   {
-    "id": "a8010cc8-b5c2-11f1-80a9-795f97aab242",
+    "id": "da637108-f4a4-11f1-a38a-6d81eb48ce00",
     "name": "Доцент Факультета информационных технологий и анализа больших данных",
     "role_name": "DevOps",
     "employer": "ФИНАНСОВЫЙ УНИВЕРСИТЕТ, ФИНУНИВЕРСИТЕТ",
     "area": "Город Москва",
-    "sal_rub": 503000,
+    "sal_rub": 106000,
     "schedule": "fullDay",
     "experience": "Не указано",
     "skills": [
       "Python"
     ],
-    "url": "https://trudvsem.ru/vacancy/card/1027700451976/a8010cc8-b5c2-11f1-80a9-795f97aab242",
+    "url": "https://trudvsem.ru/vacancy/card/1027700451976/da637108-f4a4-11f1-a38a-6d81eb48ce00",
     "source": "trudvsem"
   },
   {
-    "id": "4d0afcb8-b5c0-11f1-80a9-795f97aab242",
+    "id": "a729e2b8-f4a4-11f1-8c74-f1e554da39ec",
     "name": "Доцент Факультета информационных технологий и анализа больших данных",
     "role_name": "DevOps",
     "employer": "ФИНАНСОВЫЙ УНИВЕРСИТЕТ, ФИНУНИВЕРСИТЕТ",
     "area": "Город Москва",
-    "sal_rub": 510000,
+    "sal_rub": 120000,
     "schedule": "fullDay",
     "experience": "Не указано",
     "skills": [
       "Python"
     ],
-    "url": "https://trudvsem.ru/vacancy/card/1027700451976/4d0afcb8-b5c0-11f1-80a9-795f97aab242",
-    "source": "trudvsem"
-  },
-  {
-    "id": "011c7658-62f8-11f1-b1a3-adad5cc6cbe1",
-    "name": "Главный архитектор направления по архитектуре и технологиям программы 1С",
-    "role_name": "DevOps",
-    "employer": "ООО \"АЛРОСА ИТ\"",
-    "area": "Город Москва",
-    "sal_rub": 91990,
-    "schedule": "fullDay",
-    "experience": "Не указано",
-    "skills": [],
-    "url": "https://trudvsem.ru/vacancy/card/1195476078258/011c7658-62f8-11f1-b1a3-adad5cc6cbe1",
+    "url": "https://trudvsem.ru/vacancy/card/1027700451976/a729e2b8-f4a4-11f1-8c74-f1e554da39ec",
     "source": "trudvsem"
   },
   {
@@ -643,19 +630,6 @@
     "experience": "Не указано",
     "skills": [],
     "url": "https://trudvsem.ru/vacancy/card/1023501237330/04cfde68-e960-11f1-a003-75efbbe2ddb4",
-    "source": "trudvsem"
-  },
-  {
-    "id": "07d41318-a838-11f1-8a32-2b6903e6a9c2",
-    "name": "Главный эксперт (106047)",
-    "role_name": "DevOps",
-    "employer": "ООО \"АЛРОСА ИТ\"",
-    "area": "Новосибирская область",
-    "sal_rub": 114988,
-    "schedule": "fullDay",
-    "experience": "Не указано",
-    "skills": [],
-    "url": "https://trudvsem.ru/vacancy/card/1195476078258/07d41318-a838-11f1-8a32-2b6903e6a9c2",
     "source": "trudvsem"
   },
   {
