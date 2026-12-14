@@ -663,19 +663,6 @@
     "source": "trudvsem"
   },
   {
-    "id": "6caebeb8-7f62-11f1-9786-b151fd9bdcea",
-    "name": "Системный архитектор",
-    "role_name": "DevOps",
-    "employer": "ООО \"ПАРАДОКС\"",
-    "area": "Челябинская область",
-    "sal_rub": 115000,
-    "schedule": "fullDay",
-    "experience": "Не указано",
-    "skills": [],
-    "url": "https://trudvsem.ru/vacancy/card/1027402057110/6caebeb8-7f62-11f1-9786-b151fd9bdcea",
-    "source": "trudvsem"
-  },
-  {
     "id": "5d871e18-5d48-11f0-bfca-d549be31d974",
     "name": "Инженер-программист",
     "role_name": "DevOps",
@@ -688,6 +675,19 @@
       "CI/CD"
     ],
     "url": "https://trudvsem.ru/vacancy/card/e0b98960-e1e9-11ef-9a52-e7d0d2cf29b1/5d871e18-5d48-11f0-bfca-d549be31d974",
+    "source": "trudvsem"
+  },
+  {
+    "id": "6caebeb8-7f62-11f1-9786-b151fd9bdcea",
+    "name": "Системный архитектор",
+    "role_name": "DevOps",
+    "employer": "ООО \"ПАРАДОКС\"",
+    "area": "Челябинская область",
+    "sal_rub": 115000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1027402057110/6caebeb8-7f62-11f1-9786-b151fd9bdcea",
     "source": "trudvsem"
   },
   {
@@ -760,6 +760,19 @@
     "source": "trudvsem"
   },
   {
+    "id": "a2cee898-e1c2-11f1-bb1f-d3697881a03c",
+    "name": "Младший методолог данных",
+    "role_name": "DevOps",
+    "employer": "ООО \"БКС ФИНТЕХ\"",
+    "area": "Новосибирская область",
+    "sal_rub": 34000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1197746523259/a2cee898-e1c2-11f1-bb1f-d3697881a03c",
+    "source": "trudvsem"
+  },
+  {
     "id": "4e40e6f0-d8e6-11f1-855f-9bbc1c820699",
     "name": "Аналитик разработки SIEM-контента (SOC) [RED Security, МТС Веб Сервисы]",
     "role_name": "DevOps",
@@ -826,19 +839,6 @@
       "Spring"
     ],
     "url": "https://trudvsem.ru/vacancy/card/5147746474134/ddd97070-e336-11f1-ab45-3d4e40428e31",
-    "source": "trudvsem"
-  },
-  {
-    "id": "a2cee898-e1c2-11f1-bb1f-d3697881a03c",
-    "name": "Младший методолог данных",
-    "role_name": "DevOps",
-    "employer": "ООО \"БКС ФИНТЕХ\"",
-    "area": "Новосибирская область",
-    "sal_rub": 34000,
-    "schedule": "fullDay",
-    "experience": "Не указано",
-    "skills": [],
-    "url": "https://trudvsem.ru/vacancy/card/1197746523259/a2cee898-e1c2-11f1-bb1f-d3697881a03c",
     "source": "trudvsem"
   },
   {
@@ -974,6 +974,28 @@
     "experience": "Не указано",
     "skills": [],
     "url": "https://trudvsem.ru/vacancy/card/7226c750-02f1-11eb-8600-bfd13399602c/e2a96f44-e35b-11f1-96ac-3b0d7d846c63",
+    "source": "trudvsem"
+  },
+  {
+    "id": "0473dc24-f78c-11f1-8f42-6dab40a57ced",
+    "name": "Системный администратор Linux",
+    "role_name": "DevOps",
+    "employer": "ТЭК-Торг",
+    "area": "Чувашская Республика - Чувашия",
+    "sal_rub": 100000,
+    "schedule": "remote",
+    "experience": "Не указано",
+    "skills": [
+      "Ansible",
+      "Bash",
+      "CI/CD",
+      "Docker",
+      "Git",
+      "Linux",
+      "PostgreSQL",
+      "Python"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/7226c750-02f1-11eb-8600-bfd13399602c/0473dc24-f78c-11f1-8f42-6dab40a57ced",
     "source": "trudvsem"
   },
   {
