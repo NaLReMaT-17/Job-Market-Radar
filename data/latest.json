@@ -1,5 +1,27 @@
 [
   {
+    "id": "a960e7d5-f892-11f1-8a09-414cd8d50e57",
+    "name": "Начальник отдела разработки программного обеспечения",
+    "role_name": "Python Developer",
+    "employer": "РК-Цифра",
+    "area": "Город Москва",
+    "sal_rub": null,
+    "schedule": "flexible",
+    "experience": "Не указано",
+    "skills": [
+      "CI/CD",
+      "Java",
+      "PostgreSQL",
+      "Python",
+      "REST",
+      "React",
+      "TypeScript",
+      "gRPC"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1027700404797/a960e7d5-f892-11f1-8a09-414cd8d50e57",
+    "source": "trudvsem"
+  },
+  {
     "id": "1ab7d94f-a837-11f1-8d85-6f9b8d7d49f7",
     "name": "Инженер данных",
     "role_name": "Data Engineer",
@@ -129,21 +151,6 @@
     "experience": "Не указано",
     "skills": [],
     "url": "https://trudvsem.ru/vacancy/card/1117847020400/c200c4d3-e35d-11f1-9c60-dda0e0f24b9e",
-    "source": "trudvsem"
-  },
-  {
-    "id": "d01196d0-d364-11f1-b188-596978c8f37b",
-    "name": "DevOps инженер",
-    "role_name": "DevOps",
-    "employer": "ООО \"ЗАЗЕКС\"",
-    "area": "Ростовская область",
-    "sal_rub": 110000,
-    "schedule": "fullDay",
-    "experience": "Не указано",
-    "skills": [
-      "CI/CD"
-    ],
-    "url": "https://trudvsem.ru/vacancy/card/1106193003003/d01196d0-d364-11f1-b188-596978c8f37b",
     "source": "trudvsem"
   },
   {
@@ -495,6 +502,19 @@
     "source": "trudvsem"
   },
   {
+    "id": "ff51936a-f87e-11f1-9863-59d33e93b6a5",
+    "name": "главный программист",
+    "role_name": "DevOps",
+    "employer": "ООО \"КЕФИР\"",
+    "area": "Волгоградская область",
+    "sal_rub": 300000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1223400004299/ff51936a-f87e-11f1-9863-59d33e93b6a5",
+    "source": "trudvsem"
+  },
+  {
     "id": "8509a578-f2cf-11f1-83e9-8334025f06ef",
     "name": "SRE-инженер",
     "role_name": "DevOps",
@@ -806,33 +826,6 @@
     "experience": "Не указано",
     "skills": [],
     "url": "https://trudvsem.ru/vacancy/card/7226c750-02f1-11eb-8600-bfd13399602c/a87d5a84-d383-11f1-9fda-5fa602574bca",
-    "source": "trudvsem"
-  },
-  {
-    "id": "ddd97070-e336-11f1-ab45-3d4e40428e31",
-    "name": "Java-разработчик (Senior)",
-    "role_name": "DevOps",
-    "employer": "ООО СК \"Сбербанк Страхование\"",
-    "area": "Город Москва",
-    "sal_rub": 343300,
-    "schedule": "fullDay",
-    "experience": "Не указано",
-    "skills": [
-      "CI/CD",
-      "Docker",
-      "Git",
-      "Java",
-      "Kafka",
-      "Kubernetes",
-      "MongoDB",
-      "PostgreSQL",
-      "REST",
-      "REST API",
-      "Redis",
-      "SQL",
-      "Spring"
-    ],
-    "url": "https://trudvsem.ru/vacancy/card/5147746474134/ddd97070-e336-11f1-ab45-3d4e40428e31",
     "source": "trudvsem"
   },
   {
