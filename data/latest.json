@@ -20,5 +20,1083 @@
     ],
     "url": "https://trudvsem.ru/vacancy/card/1027700404797/a960e7d5-f892-11f1-8a09-414cd8d50e57",
     "source": "trudvsem"
+  },
+  {
+    "id": "1ab7d94f-a837-11f1-8d85-6f9b8d7d49f7",
+    "name": "Инженер данных",
+    "role_name": "Data Engineer",
+    "employer": "ООО \"ПЕТРОВИЧ-ТЕХ\"",
+    "area": "Город Санкт-Петербург",
+    "sal_rub": 261550,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "ClickHouse",
+      "Java",
+      "Kafka",
+      "SQL"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1227800065173/1ab7d94f-a837-11f1-8d85-6f9b8d7d49f7",
+    "source": "trudvsem"
+  },
+  {
+    "id": "c09ab90e-f2af-11f1-8790-13ebd1b81b4b",
+    "name": "Ведущий разработчик",
+    "role_name": "Data Engineer",
+    "employer": "ООО \"ЭКСПАСОФТ\"",
+    "area": "Новосибирская область",
+    "sal_rub": 150000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "CI/CD"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1105476097462/c09ab90e-f2af-11f1-8790-13ebd1b81b4b",
+    "source": "trudvsem"
+  },
+  {
+    "id": "76942ec8-efc3-11f1-8420-27fff18e700c",
+    "name": "разработчик баз данных",
+    "role_name": "Data Engineer",
+    "employer": "ООО \"МИТ\"",
+    "area": "Город Москва",
+    "sal_rub": 175000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "Airflow",
+      "ClickHouse",
+      "Kafka",
+      "Oracle",
+      "PostgreSQL"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/5167746410200/76942ec8-efc3-11f1-8420-27fff18e700c",
+    "source": "trudvsem"
+  },
+  {
+    "id": "54c419e0-f2bb-11f1-8790-13ebd1b81b4b",
+    "name": "DevOps-инженер",
+    "role_name": "DevOps",
+    "employer": "ЗАО \"ЗОЛОТАЯ КОРОНА\"",
+    "area": "Новосибирская область",
+    "sal_rub": 70000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "CI/CD",
+      "Jenkins"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1025402453438/54c419e0-f2bb-11f1-8790-13ebd1b81b4b",
+    "source": "trudvsem"
+  },
+  {
+    "id": "1042bde8-cee8-11f1-b31d-2fdda0a89bd0",
+    "name": "Инженер-проектировщик (DevOps)",
+    "role_name": "DevOps",
+    "employer": "ООО \"ГАЗИНФОРМСЕРВИС\"",
+    "area": "Город Санкт-Петербург",
+    "sal_rub": 130000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1047833006099/1042bde8-cee8-11f1-b31d-2fdda0a89bd0",
+    "source": "trudvsem"
+  },
+  {
+    "id": "d25560e8-fd14-11f1-af30-75975d8d2234",
+    "name": "DevOps инженер",
+    "role_name": "DevOps",
+    "employer": "АО \"МОНИТОР ЭЛЕКТРИК\"",
+    "area": "Смоленская область",
+    "sal_rub": 80000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1032600744230/d25560e8-fd14-11f1-af30-75975d8d2234",
+    "source": "trudvsem"
+  },
+  {
+    "id": "87c27f48-fd14-11f1-af30-75975d8d2234",
+    "name": "DevOps инженер",
+    "role_name": "DevOps",
+    "employer": "АО \"МОНИТОР ЭЛЕКТРИК\"",
+    "area": "Ставропольский край",
+    "sal_rub": 80000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1032600744230/87c27f48-fd14-11f1-af30-75975d8d2234",
+    "source": "trudvsem"
+  },
+  {
+    "id": "63854e58-fd14-11f1-8a9f-6153109625aa",
+    "name": "DevOps инженер",
+    "role_name": "DevOps",
+    "employer": "АО \"МОНИТОР ЭЛЕКТРИК\"",
+    "area": "Ставропольский край",
+    "sal_rub": 80000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1032600744230/63854e58-fd14-11f1-8a9f-6153109625aa",
+    "source": "trudvsem"
+  },
+  {
+    "id": "a8514e38-fd14-11f1-b419-47ee678cdc66",
+    "name": "DevOps инженер",
+    "role_name": "DevOps",
+    "employer": "АО \"МОНИТОР ЭЛЕКТРИК\"",
+    "area": "Воронежская область",
+    "sal_rub": 80000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1032600744230/a8514e38-fd14-11f1-b419-47ee678cdc66",
+    "source": "trudvsem"
+  },
+  {
+    "id": "a55b92c1-c15c-11f1-aa68-7523fb122f6d",
+    "name": "DevOps инженер",
+    "role_name": "DevOps",
+    "employer": "ООО \"ЗАЗЕКС\"",
+    "area": "Ростовская область",
+    "sal_rub": 110000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "CI/CD"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1106193003003/a55b92c1-c15c-11f1-aa68-7523fb122f6d",
+    "source": "trudvsem"
+  },
+  {
+    "id": "c200c4d3-e35d-11f1-9c60-dda0e0f24b9e",
+    "name": "DevOps-инженер",
+    "role_name": "DevOps",
+    "employer": "АО \"НИИ \"ВЕКТОР\"",
+    "area": "Город Санкт-Петербург",
+    "sal_rub": 140000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1117847020400/c200c4d3-e35d-11f1-9c60-dda0e0f24b9e",
+    "source": "trudvsem"
+  },
+  {
+    "id": "d7802aa8-a5e9-11f1-8a32-2b6903e6a9c2",
+    "name": "DevOps инженер",
+    "role_name": "DevOps",
+    "employer": "ООО \"АЛФАВИТ\"",
+    "area": "Самарская область",
+    "sal_rub": 110000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1236300022970/d7802aa8-a5e9-11f1-8a32-2b6903e6a9c2",
+    "source": "trudvsem"
+  },
+  {
+    "id": "5998b658-79c3-11f1-96a1-71ec6ab38b2c",
+    "name": "Ведущий DevOps/SRE-инженер (виртуализация, Kubernetes, СХД)",
+    "role_name": "DevOps",
+    "employer": "ГКУ \"РЕСУРСЫ ЯМАЛА\"",
+    "area": "Ямало-Ненецкий автономный округ",
+    "sal_rub": 249000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "Ansible",
+      "CI/CD",
+      "Kubernetes",
+      "Terraform"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1028900508427/5998b658-79c3-11f1-96a1-71ec6ab38b2c",
+    "source": "trudvsem"
+  },
+  {
+    "id": "8f6e1bb4-f241-11f1-987c-1152bcbcd65c",
+    "name": "Старший DevOps-инженер [Openstack, МТС Веб Сервисы]",
+    "role_name": "DevOps",
+    "employer": "МТС",
+    "area": "Свердловская область",
+    "sal_rub": 30000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "CI/CD",
+      "Git",
+      "Linux"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/7226c750-02f1-11eb-8600-bfd13399602c/8f6e1bb4-f241-11f1-987c-1152bcbcd65c",
+    "source": "trudvsem"
+  },
+  {
+    "id": "d39f6c18-6086-11f0-bc81-cb26dff57dd7",
+    "name": "Программист",
+    "role_name": "DevOps",
+    "employer": "OOO \"Инвольта\"",
+    "area": "Ивановская область",
+    "sal_rub": 62500,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "CI/CD",
+      "Vue"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1103702023402/d39f6c18-6086-11f0-bc81-cb26dff57dd7",
+    "source": "trudvsem"
+  },
+  {
+    "id": "98b280b9-7f5c-11f1-8ec3-4d99c9c3a123",
+    "name": "DevOps-инженер (middle) MS",
+    "role_name": "DevOps",
+    "employer": "ООО \"ИН-СОФТ\"",
+    "area": "Новосибирская область",
+    "sal_rub": 200000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "PostgreSQL",
+      "SQL"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1125476171226/98b280b9-7f5c-11f1-8ec3-4d99c9c3a123",
+    "source": "trudvsem"
+  },
+  {
+    "id": "208f6545-79c6-11f1-bfbc-a1d6d860641d",
+    "name": "Ведущий DevOps-инженер сопровождения ИС (БД, CI/CD, интеграции)",
+    "role_name": "DevOps",
+    "employer": "ГКУ \"РЕСУРСЫ ЯМАЛА\"",
+    "area": "Ямало-Ненецкий автономный округ",
+    "sal_rub": 196500,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "Ansible",
+      "CI/CD",
+      "PostgreSQL",
+      "REST",
+      "SQL",
+      "Terraform",
+      "gRPC"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1028900508427/208f6545-79c6-11f1-bfbc-a1d6d860641d",
+    "source": "trudvsem"
+  },
+  {
+    "id": "4cd77db0-7118-11f0-b804-cb26dff57dd7",
+    "name": "Инженер по разработке и эксплуатации информационной системы",
+    "role_name": "DevOps",
+    "employer": "АО \"РОССИЙСКИЙ ЭКСПОРТНЫЙ ЦЕНТР\"",
+    "area": "Город Москва",
+    "sal_rub": 230000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1157746363994/4cd77db0-7118-11f0-b804-cb26dff57dd7",
+    "source": "trudvsem"
+  },
+  {
+    "id": "98725c28-a116-11f1-ae19-97b17645c340",
+    "name": "Программист",
+    "role_name": "DevOps",
+    "employer": "АО \"СИМБИРСОФТ\"",
+    "area": "Ульяновская область",
+    "sal_rub": 85000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "CI/CD"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1257300005929/98725c28-a116-11f1-ae19-97b17645c340",
+    "source": "trudvsem"
+  },
+  {
+    "id": "e8d3d229-efae-11f1-b319-2ba29501a437",
+    "name": "Инженер-разработчик",
+    "role_name": "DevOps",
+    "employer": "ООО \"МОДЕРН ГЛАСС\"",
+    "area": "Челябинская область",
+    "sal_rub": 132500,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "Azure"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1027402891438/e8d3d229-efae-11f1-b319-2ba29501a437",
+    "source": "trudvsem"
+  },
+  {
+    "id": "c40e5e60-efae-11f1-b245-9de5e05a91dd",
+    "name": "Инженер-разработчик",
+    "role_name": "DevOps",
+    "employer": "ООО \"МОДЕРН ГЛАСС\"",
+    "area": "Челябинская область",
+    "sal_rub": 132500,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "Azure"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1027402891438/c40e5e60-efae-11f1-b245-9de5e05a91dd",
+    "source": "trudvsem"
+  },
+  {
+    "id": "3f4c7688-df41-11f1-87a4-09d0e8c84613",
+    "name": "Архитектор",
+    "role_name": "DevOps",
+    "employer": "АО \"ДИАЙПИ\"",
+    "area": "Челябинская область",
+    "sal_rub": 31157,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "Kubernetes"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1056601489010/3f4c7688-df41-11f1-87a4-09d0e8c84613",
+    "source": "trudvsem"
+  },
+  {
+    "id": "d7c05020-df3d-11f1-8848-6f99e28577a1",
+    "name": "Архитектор",
+    "role_name": "DevOps",
+    "employer": "АО \"ДИАЙПИ\"",
+    "area": "Свердловская область",
+    "sal_rub": 31157,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "Kubernetes"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1056601489010/d7c05020-df3d-11f1-8848-6f99e28577a1",
+    "source": "trudvsem"
+  },
+  {
+    "id": "9c805050-df3d-11f1-8f75-1b460638d8af",
+    "name": "Архитектор",
+    "role_name": "DevOps",
+    "employer": "АО \"ДИАЙПИ\"",
+    "area": "Ростовская область",
+    "sal_rub": 31157,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "Kubernetes"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1056601489010/9c805050-df3d-11f1-8f75-1b460638d8af",
+    "source": "trudvsem"
+  },
+  {
+    "id": "664377a8-df3e-11f1-8848-6f99e28577a1",
+    "name": "Архитектор",
+    "role_name": "DevOps",
+    "employer": "АО \"ДИАЙПИ\"",
+    "area": "Волгоградская область",
+    "sal_rub": 31157,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "Kubernetes"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1056601489010/664377a8-df3e-11f1-8848-6f99e28577a1",
+    "source": "trudvsem"
+  },
+  {
+    "id": "3cd46e78-df3d-11f1-87a4-09d0e8c84613",
+    "name": "Архитектор",
+    "role_name": "DevOps",
+    "employer": "АО \"ДИАЙПИ\"",
+    "area": "Город Москва",
+    "sal_rub": 40000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "Kubernetes"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1056601489010/3cd46e78-df3d-11f1-87a4-09d0e8c84613",
+    "source": "trudvsem"
+  },
+  {
+    "id": "f543d6d8-ddbc-11f1-89c5-bd417410d521",
+    "name": "Инженер-программист (направление Java)",
+    "role_name": "DevOps",
+    "employer": "ООО \"КОДЭ\"",
+    "area": "Калининградская область",
+    "sal_rub": 70000,
+    "schedule": "remote",
+    "experience": "Не указано",
+    "skills": [
+      "Java"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1143926052160/f543d6d8-ddbc-11f1-89c5-bd417410d521",
+    "source": "trudvsem"
+  },
+  {
+    "id": "eb18bd40-f218-11f1-8790-13ebd1b81b4b",
+    "name": "Инженер по тестированию",
+    "role_name": "DevOps",
+    "employer": "ООО \"ЦИТАДЕЛЬ\"",
+    "area": "Не указан",
+    "sal_rub": 40000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1055238018098/eb18bd40-f218-11f1-8790-13ebd1b81b4b",
+    "source": "trudvsem"
+  },
+  {
+    "id": "e9622feb-d1e8-11f1-b080-61572249df07",
+    "name": "Программист",
+    "role_name": "DevOps",
+    "employer": "МБДОУ \"СЕВЕРЯНОЧКА\"",
+    "area": "Ямало-Ненецкий автономный округ",
+    "sal_rub": 36500,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1028900556871/e9622feb-d1e8-11f1-b080-61572249df07",
+    "source": "trudvsem"
+  },
+  {
+    "id": "39c8e838-d6a2-11f1-9b38-1f797e5198b6",
+    "name": "Эксперт сопровождения IAM",
+    "role_name": "DevOps",
+    "employer": "АО \"ГРИНАТОМ\"",
+    "area": "Город Москва",
+    "sal_rub": 225000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1097746819720/39c8e838-d6a2-11f1-9b38-1f797e5198b6",
+    "source": "trudvsem"
+  },
+  {
+    "id": "da637108-f4a4-11f1-a38a-6d81eb48ce00",
+    "name": "Доцент Факультета информационных технологий и анализа больших данных",
+    "role_name": "DevOps",
+    "employer": "ФИНАНСОВЫЙ УНИВЕРСИТЕТ, ФИНУНИВЕРСИТЕТ",
+    "area": "Город Москва",
+    "sal_rub": 106000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "Python"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1027700451976/da637108-f4a4-11f1-a38a-6d81eb48ce00",
+    "source": "trudvsem"
+  },
+  {
+    "id": "a729e2b8-f4a4-11f1-8c74-f1e554da39ec",
+    "name": "Доцент Факультета информационных технологий и анализа больших данных",
+    "role_name": "DevOps",
+    "employer": "ФИНАНСОВЫЙ УНИВЕРСИТЕТ, ФИНУНИВЕРСИТЕТ",
+    "area": "Город Москва",
+    "sal_rub": 120000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "Python"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1027700451976/a729e2b8-f4a4-11f1-8c74-f1e554da39ec",
+    "source": "trudvsem"
+  },
+  {
+    "id": "8762ec90-f852-11f1-b557-3fe000a36d68",
+    "name": "Инженер по информационной безопасности",
+    "role_name": "DevOps",
+    "employer": "ПАО \"МОСКОВСКИЙ КРЕДИТНЫЙ БАНК\"",
+    "area": "Город Москва",
+    "sal_rub": 250000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "CI/CD"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1027739555282/8762ec90-f852-11f1-b557-3fe000a36d68",
+    "source": "trudvsem"
+  },
+  {
+    "id": "ff51936a-f87e-11f1-9863-59d33e93b6a5",
+    "name": "главный программист",
+    "role_name": "DevOps",
+    "employer": "ООО \"КЕФИР\"",
+    "area": "Волгоградская область",
+    "sal_rub": 300000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1223400004299/ff51936a-f87e-11f1-9863-59d33e93b6a5",
+    "source": "trudvsem"
+  },
+  {
+    "id": "8509a578-f2cf-11f1-83e9-8334025f06ef",
+    "name": "SRE-инженер",
+    "role_name": "DevOps",
+    "employer": "АО \"СЕВЕРСТАЛЬ-ИНФОКОМ\"",
+    "area": "Город Москва",
+    "sal_rub": 40000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1023501237330/8509a578-f2cf-11f1-83e9-8334025f06ef",
+    "source": "trudvsem"
+  },
+  {
+    "id": "7b11ad38-eeea-11f1-9cdc-43923099fc79",
+    "name": "SRE-инженер",
+    "role_name": "DevOps",
+    "employer": "АО \"СЕВЕРСТАЛЬ-ИНФОКОМ\"",
+    "area": "Город Москва",
+    "sal_rub": 40000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1023501237330/7b11ad38-eeea-11f1-9cdc-43923099fc79",
+    "source": "trudvsem"
+  },
+  {
+    "id": "52da6608-ed4f-11f1-8321-03f426ee179e",
+    "name": "SRE-инженер",
+    "role_name": "DevOps",
+    "employer": "АО \"СЕВЕРСТАЛЬ-ИНФОКОМ\"",
+    "area": "Город Москва",
+    "sal_rub": 40000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1023501237330/52da6608-ed4f-11f1-8321-03f426ee179e",
+    "source": "trudvsem"
+  },
+  {
+    "id": "04cfde68-e960-11f1-a003-75efbbe2ddb4",
+    "name": "SRE-инженер",
+    "role_name": "DevOps",
+    "employer": "АО \"СЕВЕРСТАЛЬ-ИНФОКОМ\"",
+    "area": "Город Москва",
+    "sal_rub": 40000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1023501237330/04cfde68-e960-11f1-a003-75efbbe2ddb4",
+    "source": "trudvsem"
+  },
+  {
+    "id": "78e89130-e7cf-11f1-924d-256efe424131",
+    "name": "Архитектор решений",
+    "role_name": "DevOps",
+    "employer": "АО \"СЕВЕРСТАЛЬ-ИНФОКОМ\"",
+    "area": "Город Москва",
+    "sal_rub": 40000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "Airflow"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1023501237330/78e89130-e7cf-11f1-924d-256efe424131",
+    "source": "trudvsem"
+  },
+  {
+    "id": "d0406af8-d390-11f1-86ae-9fe7202db8d6",
+    "name": "Ведущий разработчик программного обеспечения",
+    "role_name": "DevOps",
+    "employer": "ООО \"СТМ\"",
+    "area": "Не указан",
+    "sal_rub": 185000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1115260013890/d0406af8-d390-11f1-86ae-9fe7202db8d6",
+    "source": "trudvsem"
+  },
+  {
+    "id": "27e802e0-f47a-11f1-b680-3bbaf03d2541",
+    "name": "Системный инженер",
+    "role_name": "DevOps",
+    "employer": "АО \"ГРИНАТОМ\"",
+    "area": "Город Москва",
+    "sal_rub": 162500,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "CI/CD",
+      "Docker",
+      "Hadoop",
+      "Kafka",
+      "Linux",
+      "MongoDB",
+      "PostgreSQL"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1097746819720/27e802e0-f47a-11f1-b680-3bbaf03d2541",
+    "source": "trudvsem"
+  },
+  {
+    "id": "8486ffd8-7f7f-11f1-8ec3-4d99c9c3a123",
+    "name": "Инженер ИТ",
+    "role_name": "DevOps",
+    "employer": "ФИЛИАЛ АО \"КОНЦЕРН РОСЭНЕРГОАТОМ\" \"НОВОВОРОНЕЖСКАЯ АТОМНАЯ СТАНЦИЯ\"",
+    "area": "Воронежская область",
+    "sal_rub": 110000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/d2681090-7dfc-11ee-8f72-d549be31d974/8486ffd8-7f7f-11f1-8ec3-4d99c9c3a123",
+    "source": "trudvsem"
+  },
+  {
+    "id": "0e84a758-fa23-11f1-9863-59d33e93b6a5",
+    "name": "Разработчик Пайтон",
+    "role_name": "DevOps",
+    "employer": "ООО \"СЕЛЕКТЕЛ-ЛАБ\"",
+    "area": "Город Санкт-Петербург",
+    "sal_rub": 32000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1227800095489/0e84a758-fa23-11f1-9863-59d33e93b6a5",
+    "source": "trudvsem"
+  },
+  {
+    "id": "5d871e18-5d48-11f0-bfca-d549be31d974",
+    "name": "Инженер-программист",
+    "role_name": "DevOps",
+    "employer": "ГКУ СО \"ФИНТЕХ\"",
+    "area": "Сахалинская область",
+    "sal_rub": 151450,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "CI/CD"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1026501180595/5d871e18-5d48-11f0-bfca-d549be31d974",
+    "source": "trudvsem"
+  },
+  {
+    "id": "18ec8898-d8de-11f1-a422-775b9ebb0248",
+    "name": "Senior-разработчик Битрикс24 (коробочная версия)",
+    "role_name": "DevOps",
+    "employer": "ООО \"ЦСУ\"",
+    "area": "Пермский край",
+    "sal_rub": 150000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "REST",
+      "REST API",
+      "Redis",
+      "SQL"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1225900014493/18ec8898-d8de-11f1-a422-775b9ebb0248",
+    "source": "trudvsem"
+  },
+  {
+    "id": "6caebeb8-7f62-11f1-9786-b151fd9bdcea",
+    "name": "Системный архитектор",
+    "role_name": "DevOps",
+    "employer": "ООО \"ПАРАДОКС\"",
+    "area": "Челябинская область",
+    "sal_rub": 115000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1027402057110/6caebeb8-7f62-11f1-9786-b151fd9bdcea",
+    "source": "trudvsem"
+  },
+  {
+    "id": "f1b885d0-e783-11f1-8931-dd33cc8cc9df",
+    "name": "Инженер по инфраструктуре",
+    "role_name": "DevOps",
+    "employer": "АНО \"СИРИУС.КУРСЫ\"",
+    "area": "Сириус федеральная территория",
+    "sal_rub": 180000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "CI/CD"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1212300060554/f1b885d0-e783-11f1-8931-dd33cc8cc9df",
+    "source": "trudvsem"
+  },
+  {
+    "id": "04f3c954-cd41-11f1-a4f3-d96998355502",
+    "name": "Ведущий разработчик серверной части (С#) [Секретарь, МТС Веб Сервисы]",
+    "role_name": "DevOps",
+    "employer": "МТС",
+    "area": "Город Москва",
+    "sal_rub": 30000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "Azure",
+      "CI/CD",
+      "Docker",
+      "Go",
+      "Kafka",
+      "Kubernetes",
+      "RabbitMQ",
+      "Redis"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/7226c750-02f1-11eb-8600-bfd13399602c/04f3c954-cd41-11f1-a4f3-d96998355502",
+    "source": "trudvsem"
+  },
+  {
+    "id": "3c71e408-b0ed-11f0-a9be-8feb9d0fc4e0",
+    "name": "Инженер по технической поддержке (сервисный инженер)",
+    "role_name": "DevOps",
+    "employer": "ООО \"МОНЕТА ЛАБС\"",
+    "area": "Республика Татарстан (Татарстан)",
+    "sal_rub": 91000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "Linux"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1211600076225/3c71e408-b0ed-11f0-a9be-8feb9d0fc4e0",
+    "source": "trudvsem"
+  },
+  {
+    "id": "a7a6be80-e959-11f1-b708-c9f19f1be9c2",
+    "name": "Старший инженер поддержки BNG/BRAS [D-BNG, МТС Веб Сервисы]",
+    "role_name": "DevOps",
+    "employer": "МТС",
+    "area": "Свердловская область",
+    "sal_rub": 30000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "Ansible",
+      "Linux",
+      "Python"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/7226c750-02f1-11eb-8600-bfd13399602c/a7a6be80-e959-11f1-b708-c9f19f1be9c2",
+    "source": "trudvsem"
+  },
+  {
+    "id": "ef4b6888-c096-11f1-9dff-97d306130813",
+    "name": "Инженер по автоматизации",
+    "role_name": "DevOps",
+    "employer": "ООО \"ЧЕРКИЗОВО-ИНФОТЕХ\"",
+    "area": "Пензенская область",
+    "sal_rub": 80000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "Ansible",
+      "CI/CD",
+      "Kubernetes",
+      "Terraform"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1225000117737/ef4b6888-c096-11f1-9dff-97d306130813",
+    "source": "trudvsem"
+  },
+  {
+    "id": "79e23aa8-c097-11f1-9dff-97d306130813",
+    "name": "Инженер по автоматизации",
+    "role_name": "DevOps",
+    "employer": "ООО \"ЧЕРКИЗОВО-ИНФОТЕХ\"",
+    "area": "Пензенская область",
+    "sal_rub": 80000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "Ansible",
+      "CI/CD",
+      "Kubernetes",
+      "Terraform"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1225000117737/79e23aa8-c097-11f1-9dff-97d306130813",
+    "source": "trudvsem"
+  },
+  {
+    "id": "2be86048-c097-11f1-9dff-97d306130813",
+    "name": "Инженер по автоматизации",
+    "role_name": "DevOps",
+    "employer": "ООО \"ЧЕРКИЗОВО-ИНФОТЕХ\"",
+    "area": "Город Москва",
+    "sal_rub": 80000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "Ansible",
+      "CI/CD",
+      "Kubernetes",
+      "Terraform"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1225000117737/2be86048-c097-11f1-9dff-97d306130813",
+    "source": "trudvsem"
+  },
+  {
+    "id": "73d9c600-fac1-11f1-bd6c-07d26cbffa94",
+    "name": "Java-разработчик (Senior)",
+    "role_name": "DevOps",
+    "employer": "ООО СК \"Сбербанк Страхование\"",
+    "area": "Город Москва",
+    "sal_rub": 343300,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "CI/CD",
+      "Docker",
+      "Git",
+      "Java",
+      "Kafka",
+      "Kubernetes",
+      "MongoDB",
+      "PostgreSQL",
+      "REST",
+      "REST API",
+      "Redis",
+      "SQL",
+      "Spring"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/5147746474134/73d9c600-fac1-11f1-bd6c-07d26cbffa94",
+    "source": "trudvsem"
+  },
+  {
+    "id": "a87d5a84-d383-11f1-9fda-5fa602574bca",
+    "name": "Специалист по реагированию на инциденты (DFIR SOC L2) [RED Security, МТС Веб Сервисы]",
+    "role_name": "DevOps",
+    "employer": "МТС",
+    "area": "Город Москва",
+    "sal_rub": 30000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/7226c750-02f1-11eb-8600-bfd13399602c/a87d5a84-d383-11f1-9fda-5fa602574bca",
+    "source": "trudvsem"
+  },
+  {
+    "id": "4e40e6f0-d8e6-11f1-855f-9bbc1c820699",
+    "name": "Аналитик разработки SIEM-контента (SOC) [RED Security, МТС Веб Сервисы]",
+    "role_name": "DevOps",
+    "employer": "МТС",
+    "area": "Самарская область",
+    "sal_rub": 30000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/7226c750-02f1-11eb-8600-bfd13399602c/4e40e6f0-d8e6-11f1-855f-9bbc1c820699",
+    "source": "trudvsem"
+  },
+  {
+    "id": "c73552e8-5519-11f1-ae4c-b7d71698c4cb",
+    "name": "Начальник отдела разработки программного обеспечения",
+    "role_name": "DevOps",
+    "employer": "АО \"КОНЦЕРН ВКО \"АЛМАЗ - АНТЕЙ\"",
+    "area": "Город Москва",
+    "sal_rub": 244830,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1027739001993/c73552e8-5519-11f1-ae4c-b7d71698c4cb",
+    "source": "trudvsem"
+  },
+  {
+    "id": "1a8926b0-e354-11f1-ba6b-cb0470d6d1ef",
+    "name": "Начальник отдела разработки программного обеспечения",
+    "role_name": "DevOps",
+    "employer": "АО \"КОНЦЕРН ВКО \"АЛМАЗ - АНТЕЙ\"",
+    "area": "Город Москва",
+    "sal_rub": 244830,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1027739001993/1a8926b0-e354-11f1-ba6b-cb0470d6d1ef",
+    "source": "trudvsem"
+  },
+  {
+    "id": "05092614-cd41-11f1-acc4-3f3a02315f4e",
+    "name": "Ведущий инженер по машинному обучению [Секретарь, МТС Веб Сервисы]",
+    "role_name": "DevOps",
+    "employer": "МТС",
+    "area": "Город Москва",
+    "sal_rub": 30000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "Docker",
+      "Go",
+      "PyTorch",
+      "Python"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/7226c750-02f1-11eb-8600-bfd13399602c/05092614-cd41-11f1-acc4-3f3a02315f4e",
+    "source": "trudvsem"
+  },
+  {
+    "id": "0473dc24-f78c-11f1-8f42-6dab40a57ced",
+    "name": "Системный администратор Linux",
+    "role_name": "DevOps",
+    "employer": "ТЭК-Торг",
+    "area": "Чувашская Республика - Чувашия",
+    "sal_rub": 100000,
+    "schedule": "remote",
+    "experience": "Не указано",
+    "skills": [
+      "Ansible",
+      "Bash",
+      "CI/CD",
+      "Docker",
+      "Git",
+      "Linux",
+      "PostgreSQL",
+      "Python"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/7226c750-02f1-11eb-8600-bfd13399602c/0473dc24-f78c-11f1-8f42-6dab40a57ced",
+    "source": "trudvsem"
+  },
+  {
+    "id": "6dc723b4-f3ba-11f1-a30f-bb909998b005",
+    "name": "Ведущий Инженер технической поддержки [pLTE/p5G Box, МТС Веб Сервисы]",
+    "role_name": "DevOps",
+    "employer": "МТС",
+    "area": "Новосибирская область",
+    "sal_rub": 30000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Python"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/7226c750-02f1-11eb-8600-bfd13399602c/6dc723b4-f3ba-11f1-a30f-bb909998b005",
+    "source": "trudvsem"
+  },
+  {
+    "id": "9745e468-c223-11f1-aa68-7523fb122f6d",
+    "name": "Тестировщик (Верификатор) / QA Engineer",
+    "role_name": "DevOps",
+    "employer": "ООО НТЦ \"АЗИМУТ\"",
+    "area": "Не указан",
+    "sal_rub": 150000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1167746873238/9745e468-c223-11f1-aa68-7523fb122f6d",
+    "source": "trudvsem"
+  },
+  {
+    "id": "58f02308-019a-11f1-8523-db81a59d8cd5",
+    "name": "Программист программного обеспечения",
+    "role_name": "DevOps",
+    "employer": "ООО \"ПЕРФОМАНС ЛАБ СЕРВИСЕЗ\"",
+    "area": "Удмуртская Республика",
+    "sal_rub": 52500,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1117746950155/58f02308-019a-11f1-8523-db81a59d8cd5",
+    "source": "trudvsem"
+  },
+  {
+    "id": "7b261442-c327-11f1-9a33-81fa0fc133be",
+    "name": "Системный администратор",
+    "role_name": "DevOps",
+    "employer": "ООО \"ИНТЕРНЕТ-АГЕНТСТВО ИНТЕРВОЛГА\"",
+    "area": "Волгоградская область",
+    "sal_rub": 31000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "Ansible",
+      "CI/CD",
+      "Docker",
+      "Jenkins",
+      "Kubernetes",
+      "Linux",
+      "Terraform"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1093460002371/7b261442-c327-11f1-9a33-81fa0fc133be",
+    "source": "trudvsem"
+  },
+  {
+    "id": "0134078b-e411-11f1-9be5-7f6c8c1e5938",
+    "name": "Инженер по защите информации",
+    "role_name": "DevOps",
+    "employer": "ООО \"ДЖЕЙСИСИТИЭС ИНТЕРНЕЙШНЛ ЛОГИСТИКС РУС\"",
+    "area": "Город Москва",
+    "sal_rub": 62500,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1247700194290/0134078b-e411-11f1-9be5-7f6c8c1e5938",
+    "source": "trudvsem"
+  },
+  {
+    "id": "d95feb18-ed4e-11f1-945e-6d658c44abd2",
+    "name": "Разработчик ELMA",
+    "role_name": "DevOps",
+    "employer": "АО \"СЕВЕРСТАЛЬ-ИНФОКОМ\"",
+    "area": "Город Санкт-Петербург",
+    "sal_rub": 31500,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1023501237330/d95feb18-ed4e-11f1-945e-6d658c44abd2",
+    "source": "trudvsem"
+  },
+  {
+    "id": "c9a4b5ed-1b94-11f0-b4c1-e7d0d2cf29b1",
+    "name": "Инженер по разработке и эксплуатации информационной системы",
+    "role_name": "DevOps",
+    "employer": "АО \"РОССИЙСКИЙ ЭКСПОРТНЫЙ ЦЕНТР\"",
+    "area": "Город Москва",
+    "sal_rub": 230000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1157746363994/c9a4b5ed-1b94-11f0-b4c1-e7d0d2cf29b1",
+    "source": "trudvsem"
+  },
+  {
+    "id": "33eb08e8-ed94-11f1-a003-75efbbe2ddb4",
+    "name": "Администратор прикладного ПО (SRE)",
+    "role_name": "DevOps",
+    "employer": "АО \"ГРИНАТОМ\"",
+    "area": "Не указан",
+    "sal_rub": 200000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "Django",
+      "Java",
+      "PHP",
+      "Python",
+      "Spring"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1097746819720/33eb08e8-ed94-11f1-a003-75efbbe2ddb4",
+    "source": "trudvsem"
+  },
+  {
+    "id": "a78ccbb3-79c0-11f1-be4b-5ffb8b1668a9",
+    "name": "Ведущий инженер дата-центра",
+    "role_name": "DevOps",
+    "employer": "ГКУ \"РЕСУРСЫ ЯМАЛА\"",
+    "area": "Ямало-Ненецкий автономный округ",
+    "sal_rub": 122000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "Ansible",
+      "CI/CD",
+      "Kubernetes",
+      "Terraform"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1028900508427/a78ccbb3-79c0-11f1-be4b-5ffb8b1668a9",
+    "source": "trudvsem"
+  },
+  {
+    "id": "7bee45a0-5e46-11f0-bad6-d549be31d974",
+    "name": "Программист",
+    "role_name": "DevOps",
+    "employer": "ООО \"ПИЭСПИ ИНТЕРНЕШНЛ\"",
+    "area": "Алтайский край",
+    "sal_rub": 44000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1242200015166/7bee45a0-5e46-11f0-bad6-d549be31d974",
+    "source": "trudvsem"
   }
 ]
