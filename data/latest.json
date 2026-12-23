@@ -420,7 +420,7 @@
     "id": "f543d6d8-ddbc-11f1-89c5-bd417410d521",
     "name": "Инженер-программист (направление Java)",
     "role_name": "DevOps",
-    "employer": "ООО \"КОДЭ\"",
+    "employer": "Общество с ограниченной ответственностью \"КОДЭ\"",
     "area": "Калининградская область",
     "sal_rub": 70000,
     "schedule": "remote",
@@ -1097,6 +1097,47 @@
     "experience": "Не указано",
     "skills": [],
     "url": "https://trudvsem.ru/vacancy/card/1242200015166/7bee45a0-5e46-11f0-bad6-d549be31d974",
+    "source": "trudvsem"
+  },
+  {
+    "id": "457f2c80-cdf5-11f1-881f-27b7e0f02bc3",
+    "name": "Специалист по тестированию в области информационных технологий",
+    "role_name": "QA Automation",
+    "employer": "ООО \"КУАСЕРВИСЛАБ\"",
+    "area": "Тульская область",
+    "sal_rub": 112000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1227100007023/457f2c80-cdf5-11f1-881f-27b7e0f02bc3",
+    "source": "trudvsem"
+  },
+  {
+    "id": "918477e1-fde2-11f1-8a9f-6153109625aa",
+    "name": "Специалист по тестированию ПО",
+    "role_name": "QA Automation",
+    "employer": "ООО \"НПП ИТ\"",
+    "area": "Нижегородская область",
+    "sal_rub": 90000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1025202199714/918477e1-fde2-11f1-8a9f-6153109625aa",
+    "source": "trudvsem"
+  },
+  {
+    "id": "52138b98-600d-11f1-8c7d-0f19594344d3",
+    "name": "Тестировщик (Верификатор) / QA Engineer",
+    "role_name": "QA Automation",
+    "employer": "ООО \"Е-СОФТ\"",
+    "area": "Тюменская область",
+    "sal_rub": 80000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "CI/CD"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1167232093302/52138b98-600d-11f1-8c7d-0f19594344d3",
     "source": "trudvsem"
   }
 ]
