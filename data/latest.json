@@ -1,27 +1,5 @@
 [
   {
-    "id": "a960e7d5-f892-11f1-8a09-414cd8d50e57",
-    "name": "Начальник отдела разработки программного обеспечения",
-    "role_name": "Python Developer",
-    "employer": "РК-Цифра",
-    "area": "Город Москва",
-    "sal_rub": null,
-    "schedule": "flexible",
-    "experience": "Не указано",
-    "skills": [
-      "CI/CD",
-      "Java",
-      "PostgreSQL",
-      "Python",
-      "REST",
-      "React",
-      "TypeScript",
-      "gRPC"
-    ],
-    "url": "https://trudvsem.ru/vacancy/card/1027700404797/a960e7d5-f892-11f1-8a09-414cd8d50e57",
-    "source": "trudvsem"
-  },
-  {
     "id": "1ab7d94f-a837-11f1-8d85-6f9b8d7d49f7",
     "name": "Инженер данных",
     "role_name": "Data Engineer",
@@ -284,19 +262,6 @@
     "source": "trudvsem"
   },
   {
-    "id": "4cd77db0-7118-11f0-b804-cb26dff57dd7",
-    "name": "Инженер по разработке и эксплуатации информационной системы",
-    "role_name": "DevOps",
-    "employer": "АО \"РОССИЙСКИЙ ЭКСПОРТНЫЙ ЦЕНТР\"",
-    "area": "Город Москва",
-    "sal_rub": 230000,
-    "schedule": "fullDay",
-    "experience": "Не указано",
-    "skills": [],
-    "url": "https://trudvsem.ru/vacancy/card/1157746363994/4cd77db0-7118-11f0-b804-cb26dff57dd7",
-    "source": "trudvsem"
-  },
-  {
     "id": "98725c28-a116-11f1-ae19-97b17645c340",
     "name": "Программист",
     "role_name": "DevOps",
@@ -309,6 +274,19 @@
       "CI/CD"
     ],
     "url": "https://trudvsem.ru/vacancy/card/1257300005929/98725c28-a116-11f1-ae19-97b17645c340",
+    "source": "trudvsem"
+  },
+  {
+    "id": "4cd77db0-7118-11f0-b804-cb26dff57dd7",
+    "name": "Инженер по разработке и эксплуатации информационной системы",
+    "role_name": "DevOps",
+    "employer": "АО \"РОССИЙСКИЙ ЭКСПОРТНЫЙ ЦЕНТР\"",
+    "area": "Город Москва",
+    "sal_rub": 230000,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [],
+    "url": "https://trudvsem.ru/vacancy/card/1157746363994/4cd77db0-7118-11f0-b804-cb26dff57dd7",
     "source": "trudvsem"
   },
   {
@@ -656,21 +634,6 @@
     "source": "trudvsem"
   },
   {
-    "id": "5d871e18-5d48-11f0-bfca-d549be31d974",
-    "name": "Инженер-программист",
-    "role_name": "DevOps",
-    "employer": "ГКУ СО \"ФИНТЕХ\"",
-    "area": "Сахалинская область",
-    "sal_rub": 151450,
-    "schedule": "fullDay",
-    "experience": "Не указано",
-    "skills": [
-      "CI/CD"
-    ],
-    "url": "https://trudvsem.ru/vacancy/card/1026501180595/5d871e18-5d48-11f0-bfca-d549be31d974",
-    "source": "trudvsem"
-  },
-  {
     "id": "18ec8898-d8de-11f1-a422-775b9ebb0248",
     "name": "Senior-разработчик Битрикс24 (коробочная версия)",
     "role_name": "DevOps",
@@ -686,6 +649,21 @@
       "SQL"
     ],
     "url": "https://trudvsem.ru/vacancy/card/1225900014493/18ec8898-d8de-11f1-a422-775b9ebb0248",
+    "source": "trudvsem"
+  },
+  {
+    "id": "5d871e18-5d48-11f0-bfca-d549be31d974",
+    "name": "Инженер-программист",
+    "role_name": "DevOps",
+    "employer": "ГКУ СО \"ФИНТЕХ\"",
+    "area": "Сахалинская область",
+    "sal_rub": 151450,
+    "schedule": "fullDay",
+    "experience": "Не указано",
+    "skills": [
+      "CI/CD"
+    ],
+    "url": "https://trudvsem.ru/vacancy/card/1026501180595/5d871e18-5d48-11f0-bfca-d549be31d974",
     "source": "trudvsem"
   },
   {
@@ -751,23 +729,6 @@
       "Linux"
     ],
     "url": "https://trudvsem.ru/vacancy/card/1211600076225/3c71e408-b0ed-11f0-a9be-8feb9d0fc4e0",
-    "source": "trudvsem"
-  },
-  {
-    "id": "a7a6be80-e959-11f1-b708-c9f19f1be9c2",
-    "name": "Старший инженер поддержки BNG/BRAS [D-BNG, МТС Веб Сервисы]",
-    "role_name": "DevOps",
-    "employer": "МТС",
-    "area": "Свердловская область",
-    "sal_rub": 30000,
-    "schedule": "fullDay",
-    "experience": "Не указано",
-    "skills": [
-      "Ansible",
-      "Linux",
-      "Python"
-    ],
-    "url": "https://trudvsem.ru/vacancy/card/7226c750-02f1-11eb-8600-bfd13399602c/a7a6be80-e959-11f1-b708-c9f19f1be9c2",
     "source": "trudvsem"
   },
   {
